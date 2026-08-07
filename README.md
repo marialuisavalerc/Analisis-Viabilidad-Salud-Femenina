@@ -46,9 +46,7 @@ Sabiendo que una membresía de gimnasio promedio oscila entre S/ 100 y S/ 400 me
 ![Página 1 - Tiempo de Actividades](reportes_powerbi/img/actividades2024.pngades.png)
 ![Página 2 - Jornada Laboral e Ingresos](reportes_powerbi/img/ingresos2026.png)
 
-## NOTA:
-
-## Datos de actividades corresponden a la ENUT 2024 y los de ingresos a la encuesta de mercado laboral 2026.
+NOTA: Datos de actividades corresponden a la ENUT 2024 y los de ingresos a la encuesta de mercado laboral 2026.
 
 ## 💡Hallazgos
 
