@@ -211,5 +211,6 @@ Descripción: Datos de ingresos mensuales y horas trajadas a la semana - Lima Me
 
 Desarrollado por **Maria Luisa Valer**  
 Si tienes alguna sugerencia o consulta sobre el proyecto, puedes escribirme a mi correo electrónico.
-
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mariavalerc@gmail.com)
+mailto:mariavalerc@gmail.com
+Fecha de creación: 06/08/2026
