@@ -45,7 +45,6 @@ Sabiendo que una membresía de gimnasio promedio oscila entre S/ 100 y S/ 400 me
 
 ![Página 1 - Tiempo de Actividades](reportes_powerbi/img/actividades2024.pngades.png)
 ![Página 2 - Jornada Laboral e Ingresos](reportes_powerbi/img/ingresos2026.png)
-
 NOTA: Datos de actividades corresponden a la ENUT 2024 y los de ingresos a la encuesta de mercado laboral 2026.
 
 ## 💡Hallazgos
@@ -58,14 +57,14 @@ NOTA: Datos de actividades corresponden a la ENUT 2024 y los de ingresos a la en
 ## 📁 Estructura del Repositorio
 
 - `data_ingreso/`: Contiene dataset - 3 archivos csv
-  **\* V_ENUT2024_200 :** Datos demográficos de "Encuesta Nacional de Uso del tiempo 2024"
-  **\* V_ENUT2024_600 :** Datos de tiempo en actividades de "Encuesta Nacional de Uso del tiempo 2024"
-  **\* Trim Mar-Abr-May26 :** Datos de "Encuesta permanente de empleo Nacional 2026" Resultados trimestrales - Lima Metropolitana y Callao.
+   V_ENUT2024_200: Datos demográficos de "Encuesta Nacional de Uso del tiempo 2024"
+   V_ENUT2024_600: Datos de tiempo en actividades de "Encuesta Nacional de Uso del tiempo 2024"
+   Trim Mar-Abr-May26: Datos de "Encuesta permanente de empleo Nacional 2026" Resultados trimestrales - Lima Metropolitana y Callao.
 - `etl_data_ingreso_python/`: Contiene el código Python para la limpieza y transformación de datos.
 - `obtencion_data_salida_sql/`: Contiene las consultas de análisis en MySQL.
 - `data_salida/`: Contiene dataset - 2 archivos csv
-  **\* actividades2024 :** Datos de tiempo en actividades en horas semanales - Lima Metropolitana y Callao, 2024
-  **\* ingresos2026 :** Datos de ingresos mensuales y horas trajadas a la semana - Lima Metropolina y Callao, 2026
+   actividades2024: Datos de tiempo en actividades en horas semanales - Lima Metropolitana y Callao, 2024
+   ingresos2026: Datos de ingresos mensuales y horas trajadas a la semana - Lima Metropolina y Callao, 2026
 - `reportes_powerbi/`: Archivo `.pbix` y versión PDF del dashboard.
 
 ### 📖 Documentación
