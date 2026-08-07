@@ -1,0 +1,13 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos de variables sensibles
+.env
+
+# Archivos temporales del sistema
+__pycache__/
+
+# Archivos pesados data raw
+data_ingreso/*.csv
